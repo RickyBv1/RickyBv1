@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>&nbsp;
   <a href="https://rickycortes.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-rickycortes.dev-f8ac3d?style=for-the-badge&labelColor=1c1a17&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTIiIGZpbGw9IiNmOGFjM2QiIHN0cm9rZT0iIzA5MDcwNSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PC9zdmc+" alt="Portfolio: rickycortes.dev"/>
   </a>&nbsp;
   <a href="https://intellisystemsolutions.com/" target="_blank">
     <img src="https://img.shields.io/badge/Intelli%20System%20Solutions-7AA2F7?style=for-the-badge&logo=rocketdotchat&logoColor=white" alt="Intelli System Solutions"/>
