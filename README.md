@@ -95,7 +95,6 @@ const ricardo = {
 | **[rickycortes.dev](https://rickycortes.dev/)** — My portfolio, built with agents and logged session by session | `Astro` `Vue 3` `TypeScript` `Three.js` `Cloudflare` |
 | **[duo](https://github.com/RickyBv1/duo)** — Routes coding work between Claude Code and Codex by task, model, effort and plan budget | `Python` `Claude Code` `Codex CLI` |
 | **[Intelli System Solutions](https://intellisystemsolutions.com/)** — The studio I co-founded, bilingual site | `Next.js 15` `React 19` `TypeScript` `Supabase` |
-| **[Pro-Tech Auto Care](https://protechautocare.com/)** — Bilingual site for a local auto shop, spec to live in 3 days | `Next.js 16` `TypeScript` `MapLibre` |
 | **[Tic-Tac-Toe Online](https://tic-tac-toe-online-ricky.netlify.app/)** — Real-time multiplayer game | `Angular 19` `Node.js` `Socket.IO` `TypeScript` |
 
 ---
