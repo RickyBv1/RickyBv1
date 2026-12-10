@@ -72,19 +72,19 @@ const ricardo = {
 
 **AI & agents**
 
-<img src="https://img.shields.io/badge/Claude%20Code-1c1a17?style=for-the-badge&logo=claude&logoColor=f8ac3d" alt="Claude Code"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Codex-1c1a17?style=for-the-badge" alt="Codex"/>
-&nbsp;
-<img src="https://img.shields.io/badge/MCP-1c1a17?style=for-the-badge&logo=anthropic&logoColor=f8ac3d" alt="MCP"/>
+<p>
+  <img src="https://img.shields.io/badge/Claude%20Code-1c1a17?style=for-the-badge&logo=claude&logoColor=f8ac3d" alt="Claude Code"/> &nbsp;
+  <img src="https://img.shields.io/badge/Codex-1c1a17?style=for-the-badge" alt="Codex"/> &nbsp;
+  <img src="https://img.shields.io/badge/MCP-1c1a17?style=for-the-badge&logo=anthropic&logoColor=f8ac3d" alt="MCP"/>
+</p>
 
 **Animation & 3D**
 
-<img src="https://img.shields.io/badge/GSAP-1c1a17?style=for-the-badge&logo=greensock&logoColor=f8ac3d" alt="GSAP"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Three.js-1c1a17?style=for-the-badge&logo=threedotjs&logoColor=f8ac3d" alt="Three.js"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Anime.js-1c1a17?style=for-the-badge&logo=javascript&logoColor=f8ac3d" alt="Anime.js"/>
+<p>
+  <img src="https://img.shields.io/badge/GSAP-1c1a17?style=for-the-badge&logo=greensock&logoColor=f8ac3d" alt="GSAP"/> &nbsp;
+  <img src="https://img.shields.io/badge/Three.js-1c1a17?style=for-the-badge&logo=threedotjs&logoColor=f8ac3d" alt="Three.js"/> &nbsp;
+  <img src="https://img.shields.io/badge/Anime.js-1c1a17?style=for-the-badge&logo=javascript&logoColor=f8ac3d" alt="Anime.js"/>
+</p>
 
 ---
 
