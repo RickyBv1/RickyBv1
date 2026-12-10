@@ -19,7 +19,7 @@
   <a href="https://www.instagram.com/rickycortes24/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>&nbsp;
-  <a href="https://rickycortes03.vercel.app/" target="_blank">
+  <a href="https://rickycortes.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>&nbsp;
   <a href="https://intellisystemsolutions.com/" target="_blank">
