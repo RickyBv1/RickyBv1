@@ -1,36 +1,36 @@
 <!-- HEADER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ricardo%20Cort%C3%A9s&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Frontend%20Technical%20Lead%20%7C%20UI%20Craftsman&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c1a17,100:f8ac3d&height=200&section=header&text=Ricardo%20Cort%C3%A9s&fontSize=65&fontColor=f5efe6&animation=twinkling&fontAlignY=38&desc=Full-stack%20engineer%20%C2%B7%20AI%20agent%20orchestrator&descAlignY=58&descSize=18" width="100%"/>
 
 <!-- TYPING ANIMATION -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Frontend+Technical+Lead+%40+Ziontechnologie;Co-founder+%40+Intelli+System+Solutions;Vue.js+%26+TypeScript+are+my+home;Building+UIs+that+actually+ship+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F8AC3D&center=true&vCenter=true&width=650&lines=I+design%2C+build+and+ship+complete+products;Opus+plans+%C2%B7+Codex+builds+%C2%B7+I+sign+off;duo+is+public+on+GitHub;Taking+freelance+work" alt="Typing SVG" />
 </div>
 
 <br/>
 
 <!-- SOCIAL BADGES -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/ricardo-cort%C3%A9s-b29739179/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>&nbsp;
-  <a href="https://x.com/Bv1Ricky" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>&nbsp;
-  <a href="https://www.instagram.com/rickycortes24/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>&nbsp;
   <a href="https://rickycortes.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-rickycortes.dev-f8ac3d?style=for-the-badge&labelColor=1c1a17&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTIiIGZpbGw9IiNmOGFjM2QiIHN0cm9rZT0iIzA5MDcwNSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PC9zdmc+" alt="Portfolio: rickycortes.dev"/>
   </a>&nbsp;
+  <a href="https://www.linkedin.com/in/ricardo-cort%C3%A9s-b29739179/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-1c1a17?style=for-the-badge&logo=linkedin&logoColor=f8ac3d" alt="LinkedIn"/>
+  </a>&nbsp;
+  <a href="https://x.com/Bv1Ricky" target="_blank">
+    <img src="https://img.shields.io/badge/X-1c1a17?style=for-the-badge&logo=x&logoColor=f8ac3d" alt="X"/>
+  </a>&nbsp;
+  <a href="https://www.instagram.com/rickycortes24/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-1c1a17?style=for-the-badge&logo=instagram&logoColor=f8ac3d" alt="Instagram"/>
+  </a>&nbsp;
   <a href="https://intellisystemsolutions.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Intelli%20System%20Solutions-7AA2F7?style=for-the-badge&logo=rocketdotchat&logoColor=white" alt="Intelli System Solutions"/>
+    <img src="https://img.shields.io/badge/Intelli%20System%20Solutions-1c1a17?style=for-the-badge&logo=rocketdotchat&logoColor=f8ac3d" alt="Intelli System Solutions"/>
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=RickyBv1&label=Profile+Views&color=7aa2f7&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=RickyBv1&label=Profile+Views&color=f8ac3d&style=flat" alt="profile views" />
 </div>
 
 ---
@@ -39,12 +39,13 @@
 
 ```js
 const ricardo = {
-  role:      "Frontend Technical Lead @ Ziontechnologie SA",
+  role:      "Full-stack engineer · AI agent orchestrator",
+  lead:      "Frontend Technical Lead @ Ziontechnologie",
   agency:    "Co-founder @ Intelli System Solutions 🚀",
   location:  "New York, USA / Ecuador 🌎",
-  stack:     ["Vue.js 3", "Nuxt 3", "TypeScript", "Angular", "React", "Next.js"],
-  passions:  ["clean UI", "pixel-perfect design", "mentoring teams"],
-  currently: "Deepening Next.js 16 + React 19",
+  stack:     ["Vue 3", "Nuxt 3", "Next.js", "Astro", "TypeScript", "NestJS"],
+  agents:    ["Claude Code (Opus, Sonnet, Haiku)", "Codex", "duo"],
+  open:      "freelance: full-stack web & apps, creative landings, agent systems, AI mentoring",
   fun:       "Fast UIs by day, fast trails by weekend 🚵‍♂️",
 };
 ```
@@ -56,24 +57,34 @@ const ricardo = {
 **Frontend**
 
 <div>
-  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,angular,react,nextjs,flutter,ts,js,tailwind,scss,html,css&theme=dark&perline=11" />
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,astro,angular,ts,js,tailwind,scss,html,css&theme=dark&perline=12" />
 </div>
 
 <br/>
 
-**Tooling & Platforms**
+**Backend, tooling & platforms**
 
 <div>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,nodejs,cloudflare,netlify,vercel,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,mysql,supabase,git,github,cloudflare,vercel,figma,blender,vscode&theme=dark" />
 </div>
 
 <br/>
 
-**Animation Libraries**
+**AI & agents**
 
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP"/>
+<img src="https://img.shields.io/badge/Claude%20Code-1c1a17?style=for-the-badge&logo=claude&logoColor=f8ac3d" alt="Claude Code"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Anime.js-FF4081?style=for-the-badge&logo=javascript&logoColor=white" alt="Anime.js"/>
+<img src="https://img.shields.io/badge/Codex-1c1a17?style=for-the-badge" alt="Codex"/>
+&nbsp;
+<img src="https://img.shields.io/badge/MCP-1c1a17?style=for-the-badge&logo=anthropic&logoColor=f8ac3d" alt="MCP"/>
+
+**Animation & 3D**
+
+<img src="https://img.shields.io/badge/GSAP-1c1a17?style=for-the-badge&logo=greensock&logoColor=f8ac3d" alt="GSAP"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Three.js-1c1a17?style=for-the-badge&logo=threedotjs&logoColor=f8ac3d" alt="Three.js"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Anime.js-1c1a17?style=for-the-badge&logo=javascript&logoColor=f8ac3d" alt="Anime.js"/>
 
 ---
 
@@ -81,23 +92,24 @@ const ricardo = {
 
 | Project | Stack |
 |---------|-------|
-| **[Intelli System Solutions](https://intellisystemsolutions.com/)** — Tech agency I co-founded | `Next.js 15` `React 19` `TypeScript` `Cloudflare` `i18n` |
+| **[rickycortes.dev](https://rickycortes.dev/)** — My portfolio, built with agents and logged session by session | `Astro` `Vue 3` `TypeScript` `Three.js` `Cloudflare` |
+| **[duo](https://github.com/RickyBv1/duo)** — Routes coding work between Claude Code and Codex by task, model, effort and plan budget | `Python` `Claude Code` `Codex CLI` |
+| **[Intelli System Solutions](https://intellisystemsolutions.com/)** — The studio I co-founded, bilingual site | `Next.js 15` `React 19` `TypeScript` `Supabase` |
+| **[Pro-Tech Auto Care](https://protechautocare.com/)** — Bilingual site for a local auto shop, spec to live in 3 days | `Next.js 16` `TypeScript` `MapLibre` |
 | **[Tic-Tac-Toe Online](https://tic-tac-toe-online-ricky.netlify.app/)** — Real-time multiplayer game | `Angular 19` `Node.js` `Socket.IO` `TypeScript` |
-| **[Portfolio v3](https://rickycortes03.vercel.app/)** — Next.js portfolio | `Next.js 16` `TypeScript` `SCSS` |
-| **[Typing Test](https://rickybv1.github.io/Typing-test/)** — Speed typing app | `HTML` `CSS` `JavaScript` |
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RickyBv1&theme=tokyonight" height="170"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RickyBv1&theme=gruvbox" height="170"/>
   &nbsp;
-  <img src="https://streak-stats.demolab.com?user=RickyBv1&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://streak-stats.demolab.com?user=RickyBv1&background=1c1a17&ring=f8ac3d&fire=f8ac3d&currStreakNum=f5efe6&currStreakLabel=f8ac3d&sideNums=f5efe6&sideLabels=a89f91&dates=7d756a&stroke=3a352f&hide_border=true" height="170"/>
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RickyBv1&theme=tokyonight" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RickyBv1&theme=gruvbox" height="165"/>
 </div>
 
 ---
@@ -112,9 +124,9 @@ const ricardo = {
 
 <div align="center">
 
-![snake gif](https://github.com/RickyBv1/RickyBv1/blob/output/github-snake-dark.svg)
+![snake gif](https://github.com/RickyBv1/RickyBv1/blob/output/github-snake-amber.svg)
 
 </div>
 
 <!-- FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f8ac3d,100:1c1a17&height=120&section=footer" width="100%"/>

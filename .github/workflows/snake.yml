@@ -70,6 +70,8 @@ jobs:
 
             dist/github-snake-dark.svg?palette=github-dark
 
+            dist/github-snake-amber.svg?palette=github-dark&color_snake=#f8ac3d&color_dots=#161b22,#4a3a22,#7a5a26,#b8822e,#f8ac3d
+
             dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
 
         env:
